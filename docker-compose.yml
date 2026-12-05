@@ -1,0 +1,10 @@
+services:
+  tasks-web:
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_API_URL: http://192.168.1.119:3000
+    container_name: postgres18-tasks-web
+    restart: unless-stopped
+    ports:
+      - "3001:3001"
